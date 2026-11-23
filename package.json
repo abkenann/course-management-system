@@ -4,15 +4,18 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
     "test:db": "node server/test-connection.js",
     "db:schema": "node server/run-sql.js sql/01_schema.sql",
     "db:seed": "node server/run-sql.js sql/02_seed.sql",
     "db:logic": "node server/run-sql.js sql/04_logic.sql",
-    "db:reset": "npm run db:schema && npm run db:seed && npm run db:logic"
+    "db:reset": "npm run db:schema && npm run db:seed && npm run db:logic",
+    "db:test": "node server/run-sql.js sql/05_tests.sql"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC", 
+  "license": "ISC",
   "type": "commonjs",
   "dependencies": {
     "dotenv": "^18.0.10",
