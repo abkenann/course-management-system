@@ -1,0 +1,26 @@
+/* Səhifələrə xas: banner və giriş */
+.hero { position: relative; overflow: hidden; display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem;
+        background: var(--primary); color: #fff; border-radius: 16px; padding: 1.5rem 1.7rem; margin-bottom: 1.2rem;
+        background-image: repeating-radial-gradient(circle at 78% 130%, rgba(255,255,255,.07) 0 2px, transparent 2px 30px); }
+.hero > div { position: relative; min-width: 0; }
+.hero-date { opacity: .85; font-size: .95rem; margin-bottom: .35rem; }
+.hero h1 { color: #fff; font-size: clamp(1.25rem, 1rem + 1vw, 1.6rem); margin: 0 0 1rem; }
+.hero-chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.hero-chips span { background: rgba(255,255,255,.17); padding: .3rem .75rem; border-radius: 8px; font-size: .85rem; font-weight: 600; }
+.hero-av { width: 58px; height: 58px; border-radius: 50%; background: rgba(255,255,255,.2); display: grid; place-items: center;
+           font-weight: 700; font-size: 1.05rem; flex: none; }
+
+.login-wrap { display: grid; grid-template-columns: 1.1fr 1fr; min-height: 72vh; border-radius: 18px; overflow: hidden;
+              box-shadow: 0 12px 34px rgba(16,24,40,.12); margin: 1.5rem auto; max-width: 1000px; background: var(--surface); }
+.login-side { background: var(--primary); color: #fff; padding: 2.6rem; display: flex; flex-direction: column; justify-content: center;
+              background-image: repeating-radial-gradient(circle at 78% 130%, rgba(255,255,255,.07) 0 2px, transparent 2px 30px); }
+.login-side h1 { font-size: clamp(1.5rem, 1.2rem + 1vw, 1.9rem); color: #fff; }
+.login-side p { opacity: .9; }
+.login-side ul { padding-left: 1.1rem; }
+.login-side li { margin: .55rem 0; opacity: .95; }
+.login-side .rule { width: 56px; height: 4px; background: #fff; opacity: .6; border-radius: 4px; margin: .8rem 0 1.2rem; }
+form.login { margin: 0; border: 0; border-radius: 0; box-shadow: none; display: flex; flex-direction: column; justify-content: center; padding: 2.6rem; gap: .9rem; }
+form.login label { display: flex; flex-direction: column; gap: .3rem; font-size: .88rem; color: var(--muted); font-weight: 500; }
+.pw { display: flex; gap: .4rem; }
+.pw input { flex: 1; min-width: 0; }
+.wide { width: 100%; padding: .75rem; font-weight: 600; }

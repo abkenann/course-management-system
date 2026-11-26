@@ -1,0 +1,88 @@
+/* Komponentlər: kart, cədvəl, forma, düymə, badge, dialoq, bildiriş */
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.1rem 1.25rem;
+        margin-bottom: var(--gap); box-shadow: 0 1px 2px rgba(16,24,40,.04); min-width: 0; }
+.card.err { border-color: var(--danger); color: var(--danger); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: var(--gap); margin: 0 0 1.2rem; }
+.cards .card { margin: 0; }
+.stat { display: flex; align-items: center; gap: .9rem; }
+.stat b { font-size: 1.6rem; display: block; color: var(--navy); font-weight: 700; line-height: 1.15; }
+.stat span { color: var(--muted); font-size: .84rem; }
+.stat-ic { width: 44px; height: 44px; border-radius: 12px; background: color-mix(in srgb, var(--primary) 10%, #fff); color: var(--primary);
+           display: grid; place-items: center; flex: none; }
+.stat-ic .ic { width: 22px; height: 22px; }
+.toolbar { display: flex; gap: .6rem; flex-wrap: wrap; margin: .8rem 0; }
+.toolbar input { flex: 1 1 220px; min-width: 0; } .toolbar select { flex: 0 1 240px; min-width: 0; max-width: 100%; }
+.page-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; margin-bottom: .8rem; }
+.page-head p { margin: 0; }
+.tip { margin: -.35rem 0 .6rem; font-size: .85rem; }
+
+/* cədvəl */
+.scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table { width: 100%; border-collapse: collapse; font-size: .91rem; }
+th, td { text-align: left; padding: .7rem .7rem; border-bottom: 1px solid var(--border); vertical-align: middle; }
+th { color: var(--muted); font-weight: 600; font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; white-space: nowrap; }
+tbody tr:last-child td { border-bottom: 0; }
+tbody tr:hover { background: var(--hover); }
+tr.click { cursor: pointer; }
+tr.click:focus-visible { outline: 2px solid var(--primary); outline-offset: -2px; }
+.chev { color: var(--muted); font-size: 1.3rem; line-height: 1; }
+tr.click:hover .chev { color: var(--primary); }
+.empty { text-align: center; color: var(--muted); padding: 1.8rem; }
+.row-actions { display: flex; gap: .4rem; justify-content: flex-end; flex-wrap: wrap; }
+.row-actions button { padding: .3rem .65rem; font-size: .85rem; }
+
+.badge { display: inline-block; padding: .16rem .6rem; border-radius: 999px; font-size: .76rem; font-weight: 600; white-space: nowrap; }
+.badge.ok { background: color-mix(in srgb, var(--success) 13%, #fff); color: var(--success); }
+.badge.err { background: color-mix(in srgb, var(--danger) 12%, #fff); color: var(--danger); }
+.badge.mute { background: #eef0f5; color: var(--muted); }
+.miss { color: var(--danger); font-size: .8rem; }
+.bar { height: 10px; background: #edf0f6; border-radius: 999px; overflow: hidden; min-width: 90px; }
+.bar i { display: block; height: 100%; background: var(--primary); border-radius: 999px; }
+.bar i.full { background: var(--danger); }
+
+/* forma və düymələr */
+input, select, button { font: inherit; }
+input, select { padding: .55rem .75rem; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); color: var(--text); }
+input:focus, select:focus { outline: 2px solid color-mix(in srgb, var(--primary) 35%, transparent); border-color: var(--primary); }
+button, .btn { padding: .5rem .95rem; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--text);
+               cursor: pointer; text-decoration: none; display: inline-block; font-weight: 500; transition: background .15s, border-color .15s; }
+button:hover:not(:disabled), .btn:hover { border-color: var(--primary); background: var(--hover); }
+button.primary, .btn.primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+button.primary:hover:not(:disabled), .btn.primary:hover { background: var(--primary-dark); border-color: var(--primary-dark); }
+button.danger { color: var(--danger); border-color: color-mix(in srgb, var(--danger) 45%, #fff); }
+button.danger:hover:not(:disabled) { background: color-mix(in srgb, var(--danger) 8%, #fff); border-color: var(--danger); }
+button:disabled { opacity: .55; cursor: progress; }
+.ghost { background: transparent; }
+input.gi { width: 90px; }
+.form-err { background: color-mix(in srgb, var(--danger) 10%, #fff); color: var(--danger); padding: .55rem .75rem; border-radius: 10px; font-size: .88rem; }
+.hint { font-size: .8rem; color: var(--muted); margin: 0; }
+.res { padding: .8rem 1rem; border-radius: 10px; margin-top: .8rem; border: 1px solid; background: var(--surface); }
+.res.ok { border-color: var(--success); color: var(--success); }
+.res.err { border-color: var(--danger); color: var(--danger); }
+.presets { display: flex; flex-wrap: wrap; gap: .5rem; }
+
+/* bildiriş */
+#toasts { position: fixed; right: 1rem; bottom: 1rem; display: flex; flex-direction: column; gap: .5rem; z-index: 60; max-width: min(380px, 92vw); }
+.toast { background: var(--surface); border-left: 5px solid var(--success); padding: .7rem .9rem; border-radius: 10px; box-shadow: 0 8px 24px rgba(16,24,40,.22); }
+.toast.err { border-color: var(--danger); }
+.toast small { display: block; margin-top: .2rem; }
+
+/* dialoq */
+dialog.dlg { border: 1px solid var(--border); border-radius: 16px; padding: 0; background: var(--surface); color: var(--text);
+             width: min(960px, 94vw); max-height: 90vh; box-shadow: 0 20px 50px rgba(16,24,40,.35); }
+dialog.dlg::backdrop { background: rgba(10, 16, 30, .5); }
+dialog.dlg:has(form.dform) { width: min(560px, 94vw); }
+.dlg-in { padding: 1.3rem 1.4rem; max-height: 90vh; overflow-y: auto; overscroll-behavior: contain; }
+.dlg-head { display: flex; justify-content: space-between; gap: 1rem; align-items: flex-start; }
+.dlg-head h3 { margin: 0 0 .2rem; font-size: 1.2rem; }
+.dlg-head p { margin: 0; }
+.cards.mini { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: .7rem; margin: .9rem 0 0; }
+.cards.mini .stat { display: block; }
+.cards.mini .stat b { font-size: 1.2rem; }
+.dform h3 { margin-bottom: .9rem; }
+.fgrid { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.dform label { display: flex; flex-direction: column; gap: .3rem; font-size: .88rem; color: var(--muted); font-weight: 500; min-width: 0; }
+.dform input, .dform select { color: var(--text); width: 100%; min-width: 0; }
+.dform .req { color: var(--danger); }
+.dform .form-err { margin-top: .8rem; }
+.dlg-actions { display: flex; justify-content: flex-end; gap: .6rem; margin-top: 1.1rem; }

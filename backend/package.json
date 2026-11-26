@@ -1,0 +1,25 @@
+{
+  "name": "course-registration-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ADNSU Kurs Qeydiyyat Sistemi: API server",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test:db": "node scripts/test-connection.js",
+    "db:schema": "node scripts/run-sql.js ../database/01_schema.sql",
+    "db:seed": "node scripts/run-sql.js ../database/02_seed.sql",
+    "db:logic": "node scripts/run-sql.js ../database/04_logic.sql",
+    "db:users": "node scripts/run-sql.js ../database/06_users.sql && node scripts/seed-users.js",
+    "db:test": "node scripts/run-sql.js ../database/05_tests.sql",
+    "db:reset": "npm run db:schema && npm run db:seed && npm run db:logic && npm run db:users"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  }
+}

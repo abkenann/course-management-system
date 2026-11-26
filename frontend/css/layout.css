@@ -1,0 +1,48 @@
+/* Səhifə quruluşu: yan panel, yuxarı zolaq, məzmun */
+.layout { display: grid; grid-template-columns: 264px minmax(0, 1fr); min-height: 100vh; }
+body.nologin .layout { grid-template-columns: minmax(0, 1fr); }
+body.nologin .side { display: none; }
+
+.side { background: var(--surface); border-right: 1px solid var(--border); display: flex; flex-direction: column;
+        position: sticky; top: 0; height: 100vh; height: 100dvh; overflow-y: auto; overscroll-behavior: contain; z-index: 40; }
+.content { min-width: 0; display: flex; flex-direction: column; }
+main { padding: 1.5rem var(--pad-x) 2.5rem; width: 100%; max-width: 1280px; margin: 0 auto; flex: 1; min-width: 0; }
+
+/* loqo */
+.brand { display: flex; align-items: center; min-height: var(--topbar-h); padding: .8rem 1.3rem; border-bottom: 1px solid var(--border);
+         text-decoration: none; color: var(--navy); }
+.logo-img { max-height: 44px; max-width: 100%; width: auto; display: block; }
+.logo-fb { display: flex; flex-direction: column; line-height: 1.15; }
+.logo-fb b { font-size: 1.5rem; letter-spacing: .08em; color: var(--navy); }
+.logo-fb small { font-size: .62rem; color: var(--muted); max-width: 200px; }
+.brand-top { display: none; border: 0; padding: 0; min-height: 0; }
+.brand-top .logo-img { max-height: 34px; }
+body.nologin .brand-top { display: flex; }
+
+/* yuxarı zolaq */
+.top { background: var(--surface); border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: .8rem;
+       padding: 0 var(--pad-x); padding-top: env(safe-area-inset-top); min-height: var(--topbar-h); position: sticky; top: 0; z-index: 30; }
+.grow { flex: 1; }
+.menu { display: none; font-size: 1.25rem; line-height: 1; padding: .45rem .7rem; }
+.who { display: flex; align-items: center; gap: .65rem; min-width: 0; }
+.who-t { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+.who-t b { font-size: .88rem; color: var(--navy); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 200px; }
+.who-t small { font-size: .74rem; }
+.avatar { width: 38px; height: 38px; border-radius: 50%; background: color-mix(in srgb, var(--primary) 12%, #fff); color: var(--primary);
+          display: grid; place-items: center; font-weight: 700; font-size: .85rem; flex: none; }
+.logout { display: inline-flex; align-items: center; gap: .45rem; color: var(--muted); }
+.logout .ic { width: 18px; height: 18px; }
+.logout:hover:not(:disabled) { color: var(--danger); border-color: var(--danger); }
+
+/* menyu */
+nav { display: flex; flex-direction: column; gap: .2rem; padding: 1.1rem .9rem; }
+.nav-title { font-size: .7rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); padding: .1rem .8rem .5rem; }
+nav a { display: flex; align-items: center; gap: .85rem; padding: .78rem .9rem; border-radius: 12px; color: #4b5468; text-decoration: none;
+        font-weight: 500; position: relative; transition: background .15s, color .15s; }
+nav a .ic { color: #8a93a6; transition: color .15s; }
+nav a:hover { background: var(--hover); color: var(--navy); }
+nav a:hover .ic, nav a.on .ic { color: var(--navy); }
+nav a.on { background: var(--hover); color: var(--navy); font-weight: 600; }
+nav a.on::before { content: ""; position: absolute; left: -.9rem; top: 12%; bottom: 12%; width: 4px; border-radius: 0 4px 4px 0; background: var(--navy); }
+
+.backdrop { display: none; position: fixed; inset: 0; background: rgba(10, 16, 30, .5); z-index: 35; }

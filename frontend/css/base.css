@@ -1,0 +1,37 @@
+/* Əsas: dəyişənlər, reset, tipoqrafiya */
+:root {
+  --primary: #1266d4;
+  --primary-dark: #0e4fa8;
+  --navy: #0f2557;
+  --bg: #f6f7fb;
+  --surface: #ffffff;
+  --text: #1b2438;
+  --muted: #6b7488;
+  --border: #e6e9f0;
+  --hover: #f0f3f9;
+  --success: #1a7f4b;
+  --danger: #d23b2e;
+  --radius: 14px;
+  --gap: 1rem;
+  --pad-x: 1.8rem;
+  --topbar-h: 71px;
+  color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+html, body { margin: 0; }
+body { font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text);
+       min-height: 100vh; line-height: 1.5; font-size: 15px; -webkit-font-smoothing: antialiased; overflow-wrap: anywhere; }
+img, svg { max-width: 100%; }
+h1 { font-size: clamp(1.25rem, 1rem + 1vw, 1.6rem); margin: 0 0 .25rem; font-weight: 700; color: var(--navy); letter-spacing: -.01em; }
+h2 { margin: 0 0 .5rem; }
+h3 { margin: 0 0 .75rem; font-size: 1.02rem; font-weight: 600; color: var(--navy); }
+h4 { margin: 1.1rem 0 .5rem; font-size: .98rem; font-weight: 600; }
+a { color: var(--primary); }
+small { color: var(--muted); }
+.muted { color: var(--muted); }
+code { background: #eef0f5; padding: .1rem .4rem; border-radius: 6px; font-size: .85em; }
+[hidden] { display: none !important; }
+.ic { width: 20px; height: 20px; flex: none; }
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
