@@ -1,5 +1,4 @@
 node_modules/
-.env
-
 .vercel
 .env*
+!.env.examplegit check-ignore -v backend/.env backend/.env.example .env.local
