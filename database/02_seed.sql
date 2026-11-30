@@ -1,8 +1,3 @@
--- =====================================================================
--- Course Registration System | 02_seed.sql
--- Təkrar işlədilə bilər: əvvəlcə cədvəlləri təmizləyir, ID-ləri 1-dən başladır.
--- ID-lər deterministikdir, ona görə aşağıda FK-lər rəqəmlə yazılıb.
--- =====================================================================
 
 TRUNCATE waitlist, enrollments, sections, prerequisites, courses,
          semesters, instructors, students, departments

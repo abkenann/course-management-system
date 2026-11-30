@@ -1,7 +1,3 @@
- -- =====================================================================
--- Course Registration System | 01_schema.sql
--- Skripti sifirdan istənilən vaxt işlətmək olar (əvvəlcə köhnə cədvəlləri silir)
--- =====================================================================
 
 DROP TABLE IF EXISTS waitlist      CASCADE;
 DROP TABLE IF EXISTS enrollments   CASCADE;

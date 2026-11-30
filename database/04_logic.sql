@@ -1,12 +1,4 @@
--- =====================================================================
--- Course Registration System | 04_logic.sql
--- 3 view, 2 function (register_student, drop_student), 1 trigger
--- PostgreSQL 11+ tələb olunur (EXECUTE FUNCTION sintaksisi).
--- Xəta mesajları [BRx] ilə başlayır, hansı biznes qaydasının pozulduğunu göstərir.
--- =====================================================================
 
-
--- =====================================================================
 -- VIEW 1: v_section_availability
 -- Hər section üçün tutum, yazılan, boş yer, waitlist sayı və status.
 -- UI-dakı "Course / Capacity / Enrolled / Status" cədvəli məhz bundan oxuyacaq.
